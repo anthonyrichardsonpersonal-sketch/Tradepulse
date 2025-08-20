@@ -1,0 +1,246 @@
+
+Build this website using Next.js (React framework) so I can deploy it on Vercel. 
+
+Make sure the project has a package.json with all dependencies, 
+
+and the build command is set up correctly ("npm run build"). 
+
+The output should work with Vercel’s defaults for Next.js projects.
+
+Core Functionality
+
+
+
+Type of Trades:
+
+
+
+Stocks & ETFs: Most widely accessible and trusted for general users.
+
+
+
+Optional Crypto: Could be a premium toggle; crypto has high volatility, which some users love.
+
+
+
+Avoid overly niche markets at first (options, forex) to keep it simple and credible.
+
+
+
+Alert Delivery:
+
+
+
+Push notifications → high engagement, instant updates.
+
+
+
+In-app notifications & email → allows users to review trades and backtest.
+
+
+
+Optional: SMS alerts for high-paying premium users.
+
+
+
+Criteria for “Trade of the Day”:
+
+
+
+Hybrid approach for credibility:
+
+
+
+Technical analysis (moving averages, RSI, trend lines)
+
+
+
+News sentiment analysis (AI reads major market news for impact)
+
+
+
+User filtering (users can select sectors or risk tolerance)
+
+
+
+Optional: “AI Confidence Score” (0–100%) showing rationale strength.
+
+
+
+2. User Experience
+
+
+
+Customizable Alerts:
+
+
+
+Yes. Users can set risk tolerance (low, medium, high), sectors, or asset type.
+
+
+
+Historical Trades:
+
+
+
+Yes. Show past “Trade of the Day” with outcomes → builds credibility and trust.
+
+
+
+User Accounts:
+
+
+
+Recommended. Enables tracking, personalization, performance stats, and premium tiers.
+
+
+
+3. Data & Features
+
+
+
+Trading Data Sources:
+
+
+
+Primary: Financial APIs like Polygon.io, Alpha Vantage, or Yahoo Finance.
+
+
+
+News/AI sentiment: Integrate APIs like NewsAPI, Benzinga, or custom NLP models.
+
+
+
+Additional Information:
+
+
+
+Charts with technical indicators
+
+
+
+Trade rationale summary (“Why this trade?”)
+
+
+
+Optional: Risk metrics and potential stop-loss suggestions
+
+
+
+Performance Tracking:
+
+
+
+Users can track how they would have performed if they followed past alerts
+
+
+
+Optional: Gamification/leaderboard for following trades
+
+
+
+4. Technical Preferences
+
+
+
+Platforms:
+
+
+
+Mobile-first: iOS + Android using React Native or Flutter for cross-platform speed.
+
+
+
+Web dashboard optional for deeper analytics.
+
+
+
+Backend:
+
+
+
+Node.js or Python backend for data fetching, AI processing, and push notification service.
+
+
+
+Database: PostgreSQL (trades, user data) + Redis for real-time alert handling.
+
+
+
+AI/Automation:
+
+
+
+Use AI for:
+
+
+
+News sentiment analysis
+
+
+
+Trend prediction / scoring trades
+
+
+
+Optional: Machine learning to refine “Trade of the Day” selection based on user engagement and market outcomes.
+
+
+
+5. Monetization & Growth
+
+
+
+Freemium model:
+
+
+
+Free tier: 1–2 daily trades, limited historical data, basic alerts
+
+
+
+Premium: Full trade history, AI insights, crypto trades, risk metrics, SMS alerts
+
+
+
+Referral & Social Sharing: Users can share successful trades → viral growth
+
+
+
+Optimal App Strategy Summary
+
+
+
+Focus on stocks/ETFs first, optional crypto
+
+
+
+Push notifications + in-app history
+
+
+
+Hybrid AI + technical + news scoring system for trade selection
+
+
+
+Allow customized alerts & risk settings
+
+
+
+Show historical trades for credibility
+
+
+
+Cross-platform mobile app with optional web dashboard
+
+
+
+Monetize via freemium and premium tiers
+
+
+
+make sure the website has a sleek and defined design with a white backround
+
+
+No file chosenNo file chosen
+ChatGPT can make mistakes. Check important info.
